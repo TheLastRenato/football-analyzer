@@ -18,8 +18,8 @@ Projeto experimental de análise esportiva. O repositório atual contém uma API
 ## Preparação do ambiente
 
 ```bash
-git clone https://github.com/TheLastRenato/analise-de-dados.git
-cd analise-de-dados
+git clone https://github.com/TheLastRenato/football-analyzer.git
+cd football-analyzer
 pnpm install
 ```
 
